@@ -746,7 +746,7 @@ function submitForm() {
   // 4. 執行身分「我」、存取權「所有人」→ 部署
   // 5. 複製產生的網址貼到下方 GAS_URL
   // =========================================================
-  const GAS_URL = ''; // ← 貼上 Apps Script 部署網址
+  const GAS_URL = 'https://script.google.com/macros/s/AKfycbwZXeYJtCX5bJdvmFmy0SICcEe17c7FsFn-DqQBXJYFErrZOoli6npGrN1y1CRLmCF-Kw/exec'; // ← 貼上 Apps Script 部署網址
 
   if (GAS_URL) {
     fetch(GAS_URL, { method: 'POST', body: JSON.stringify(data) })
