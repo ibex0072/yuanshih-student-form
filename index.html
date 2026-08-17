@@ -635,10 +635,9 @@ body::after {
 
   <!-- 成功 -->
   <div class="success-box" id="successBox">
-    <div class="success-kana">ありがとうございます</div>
+    <div class="success-kana">Thank you</div>
     <i class="ti ti-circle-check success-icon"></i>
     <h3>資料已成功送出</h3>
-    <p>感謝您填寫學生資料，<br>我們將盡快與您聯繫確認課程安排。</p>
     <button class="reset-btn" onclick="resetForm()">再填一份</button>
   </div>
 
@@ -747,7 +746,7 @@ function submitForm() {
   // 4. 執行身分「我」、存取權「所有人」→ 部署
   // 5. 複製產生的網址貼到下方 GAS_URL
   // =========================================================
-  const GAS_URL = 'https://script.google.com/macros/s/AKfycbwZXeYJtCX5bJdvmFmy0SICcEe17c7FsFn-DqQBXJYFErrZOoli6npGrN1y1CRLmCF-Kw/exec'; // ← 貼上 Apps Script 部署網址
+  const GAS_URL = ''; // ← 貼上 Apps Script 部署網址
 
   if (GAS_URL) {
     fetch(GAS_URL, { method: 'POST', body: JSON.stringify(data) })
